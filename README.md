@@ -6,7 +6,7 @@ Research on large language models, graph learning, reinforcement learning, and m
 
 ## Updating the site
 
-Edit the publication and software entries in `index.html`. Open the file locally to check the layout and filters. GitHub Pages publishes the repository root on each push to `main`.
+Edit the publication and software entries in `index.html`. Use the Code and Data filters to test the resource links. Add data-code="yes" or data-dataset="yes" to the article only when the corresponding materials are linked. Keep related implementations and forks separate from the original paper’s code. Open the file locally to check the layout and filters. GitHub Pages publishes the repository root on each push to `main`.
 
 ## Related research
 

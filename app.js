@@ -1,11 +1,12 @@
 const one=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s))
-const input=one('input'),list=one('#list'),papers=all('article'),buttons=all('.filters button'),sort=one('select'),more=one('.more')
+const input=one('input[type=search]'),list=one('#list'),papers=all('article'),buttons=all('.filters button'),sort=one('select'),more=one('.more')
+const withCode=one('#with-code'),withData=one('#with-data')
 let category='all',limit=9
 const clean=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()
 const index=papers.map(p=>clean(p.innerText+' '+p.textContent+' '+p.dataset.search+' '+p.dataset.topic))
 function render(){
  const query=clean(input.value).split(' ')
- const matches=papers.filter((p,i)=>(category==='all'||p.dataset.topic.includes(category))&&query.every(t=>index[i].includes(t)))
+ const matches=papers.filter((p,i)=>(category==='all'||p.dataset.topic.includes(category))&&(!withCode.checked||p.hasAttribute("data-code"))&&(!withData.checked||p.hasAttribute("data-dataset"))&&query.every(t=>index[i].includes(t)))
  if(sort.value==='asc')matches.sort((a,b)=>Number(a.querySelector('time').innerText)-Number(b.querySelector('time').innerText))
  list.replaceChildren(...matches.slice(0,limit))
  buttons.forEach(b=>b.setAttribute('aria-pressed',b.value===category))
@@ -16,9 +17,10 @@ function render(){
 }
 function reset(t){category=t;limit=9;render()}
 buttons.forEach(b=>b.onclick=()=>reset(b.value))
-all('[data-filter]').forEach(a=>a.onclick=()=>{input.value='';reset(a.dataset.filter)})
-one('.empty button').onclick=()=>{input.value='';reset('all')}
-input.oninput=sort.onchange=()=>reset(category)
+function clearResources(){withCode.checked=withData.checked=false}
+all('[data-filter]').forEach(a=>a.onclick=()=>{input.value='';clearResources();reset(a.dataset.filter)})
+one('.empty button').onclick=()=>{input.value='';clearResources();reset('all')}
+withCode.onchange=withData.onchange=input.oninput=sort.onchange=()=>reset(category)
 more.onclick=()=>{limit+=9;render()}
 render()
 const c=one('canvas'),g=c.getContext('2d')
