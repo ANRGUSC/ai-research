@@ -2,7 +2,7 @@
 
 [Browse publications and software](https://anrgusc.github.io/ai-research/)
 
-Research on large language models, reinforcement learning, and multi-armed bandits at the University of Southern California’s Autonomous Networks Research Group.
+Research on large language models, graph learning, reinforcement learning, and multi-armed bandits at the University of Southern California’s Autonomous Networks Research Group.
 
 ## Updating the site
 
