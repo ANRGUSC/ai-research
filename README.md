@@ -1,8 +1,17 @@
-# AI Research at USC ANRG
+# Artificial Intelligence & Decision Sciences at USC ANRG
 
-[Browse publications and software](https://anrgusc.github.io/ai-research/)
+[Browse publications and public software](https://anrgusc.github.io/ai-research/)
 
-Research on large language models, graph learning, reinforcement learning, and multi-armed bandits at the University of Southern California’s Autonomous Networks Research Group.
+- [Large language models](https://anrgusc.github.io/ai-research/?topic=llms#publications) (L)
+- [Graph learning](https://anrgusc.github.io/ai-research/?topic=graph-learning#publications) (G)
+- [Reinforcement learning](https://anrgusc.github.io/ai-research/?topic=reinforcement-learning#publications) (R)
+- [Multi-armed bandits](https://anrgusc.github.io/ai-research/?topic=bandits#publications) (M)
+- [Game Theory & Economics](https://anrgusc.github.io/ai-research/?topic=game-theory-economics#publications) (E)
+- [Optimization](https://anrgusc.github.io/ai-research/?topic=optimization#publications) (O)
+
+The collection draws on the [USC ANRG publication archive](https://anrg.usc.edu/www/publications/), public manuscripts, publisher records and [ANRGUSC repositories](https://github.com/ANRGUSC). Conference and journal publications may have separate entries. “Find paper” searches for a title when a direct link is unavailable.
+
+Use a single article per publication. Combine topic letters in data-topic, add corresponding badges and include the topic names in data-search. For example, QLAMMP is tagged REO. All papers counts each record once. Test the deep links, search, topic filters and light and dark modes after editing.
 
 ## Updating the site
 

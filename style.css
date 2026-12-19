@@ -30,3 +30,16 @@
 @media(max-width:720px){.availability{gap:12px 18px}.availability a{margin-left:0}.datasets[open] summary{margin-left:0}.datasets div{justify-content:start}}
 
 .availability input:focus-visible{outline:2px solid var(--r);outline-offset:3px}
+.hero h1{font-size:clamp(46px,5.2vw,74px);line-height:1.01}
+.hero canvas{mask-image:linear-gradient(90deg,transparent,#000 33%)}
+.stamp{flex-direction:column;align-items:flex-start}
+.topics{display:flex;gap:5px;flex-wrap:wrap}
+.stamp .E{background:#f6e8d1;color:#754408}
+.stamp .O{background:#e1f1ef;color:#145c52}
+[data-dark] .stamp .E{background:#463726;color:#ffdc9d}
+[data-dark] .stamp .O{background:#193d39;color:#a0e5d9}
+.citation,.actions,.essay,.project{min-width:0;overflow-wrap:anywhere}
+footer .links{flex-wrap:wrap}
+@media(min-width:921px) and (max-width:1070px){.stamp span{font-size:11px;letter-spacing:0;padding:4px 6px}}
+@media(max-width:920px){.stamp span{font-size:11px;letter-spacing:0;padding:4px 5px}}
+@media(max-width:720px){.hero h1{font-size:clamp(31px,9.65vw,61px)}.hero canvas{mask-image:none}.stamp{flex-direction:row;align-items:center}.filters button{font-size:13px;padding:8px 10px}.stamp span{font-size:12px;padding:4px 7px}}
