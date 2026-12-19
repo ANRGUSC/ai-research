@@ -1,4 +1,4 @@
-# Artificial Intelligence & Decision Sciences at USC ANRG
+# Artificial Intelligence at USC ANRG
 
 [Browse publications and public software](https://anrgusc.github.io/ai-research/)
 
