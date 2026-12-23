@@ -21,3 +21,7 @@ Edit the publication and software entries in `index.html`. Use the Code and Data
 
 - [Formal verification](https://anrgusc.github.io/formal-verification/)
 - [Distributed edge–cloud computing](https://anrgusc.github.io/edge-cloud-computing/)
+
+## License
+
+The [BSD 3-Clause License](LICENSE) covers the original website code only. Publications, text, images, logos, and linked projects retain their own terms.
